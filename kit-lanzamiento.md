@@ -1,4 +1,6 @@
-# Kit de lanzamiento — Escudo Post-Cuántico HV (SIN PUBLICAR)
+# Kit de lanzamiento — Escudo Post-Cuántico HV v1.1 (SIN PUBLICAR)
+
+Novedades v1.1: certificado con QR de verificación, reporte PDF descargable, póster para WhatsApp, inglés básico ES/EN y blindaje local de códigos con registro de canjes.
 
 © 2026 Héctor Valencia. No contactar negocios ni publicar anuncios sin
 aprobación concreta de Héctor.

@@ -1,4 +1,4 @@
-# Escudo Post-Cuántico HV v1.0 🛡️⚛️
+# Escudo Post-Cuántico HV v1.1 🛡️⚛️
 
 **© 2026 Héctor Valencia** · Hecho en Tampico, Tamaulipas.
 
@@ -17,8 +17,8 @@ pagada con precios justos editables solo por el dueño.
 - Todo se calcula en el celular; no se guardan contraseñas ni se manda nada
   a servidores. Nunca promete romper llaves reales.
 
-## Enlaces v1.0
+## Enlaces v1.1
 - App: https://elthorvalencia-collab.github.io/escudo-post-cuantico-hv-app/
 - Descarga: https://elthorvalencia-collab.github.io/escudo-post-cuantico-hv-app/descarga.html
 - iPhone: https://elthorvalencia-collab.github.io/escudo-post-cuantico-hv-app/app/
-- APK Android v1.0: https://github.com/elthorvalencia-collab/escudo-post-cuantico-hv-app/releases/download/v1.0/escudo-post-cuantico-hv.apk
+- APK Android v1.1: https://github.com/elthorvalencia-collab/escudo-post-cuantico-hv-app/releases/download/v1.1/escudo-post-cuantico-hv.apk
