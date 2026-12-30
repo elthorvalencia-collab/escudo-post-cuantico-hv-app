@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Escudo Post-Cuántico HV — Negocios listos para la era cuántica</title>
+<meta name="description" content="Escáner serio y de confianza para negocios de Tampico, Ciudad Madero y Altamira: revisa contraseñas, llaves y sistemas vulnerables a la computación cuántica, con plan de migración post-cuántica. © 2026 Héctor Valencia">
+<meta name="theme-color" content="#071a2e">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.json">
+<style>
+:root{--bg:#071a2e;--bg2:#0b2742;--card:#0e2f4d;--card2:#123a5e;--ink:#eef6ff;--mut:#b9d2e8;--gold:#f5c451;--teal:#2dd4bf;--green:#34d399;--yellow:#fbbf24;--red:#f87171;--line:#1e4a73;--radius:18px}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:linear-gradient(180deg,var(--bg),#051222 60%,#04101f);color:var(--ink);font-size:17px;line-height:1.5}
+body.grande{font-size:20px}
+body.contraste{--card:#000;--card2:#111;--mut:#fff;--line:#f5c451}
+a{color:var(--teal)}
+header{position:sticky;top:0;z-index:50;background:rgba(7,26,46,.96);backdrop-filter:blur(8px);border-bottom:2px solid var(--gold);padding:10px 14px;display:flex;align-items:center;gap:10px}
+.logo{font-size:34px;line-height:1}
+.htitle{flex:1;min-width:0}
+.htitle b{display:block;font-size:19px;letter-spacing:.2px;background:linear-gradient(90deg,#fff,var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.htitle span{font-size:13px;color:var(--mut)}
+.crown{background:linear-gradient(180deg,#ffe08a,var(--gold));color:#3a2a00;border:0;border-radius:14px;font-size:24px;padding:8px 14px;cursor:pointer;min-height:52px;font-weight:800}
+nav{display:flex;gap:8px;overflow-x:auto;padding:10px 14px;background:rgba(11,39,66,.9);position:sticky;top:74px;z-index:49;scrollbar-width:thin}
+nav button{flex:0 0 auto;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:10px 16px;font-size:16px;cursor:pointer;min-height:48px}
+nav button.on{background:var(--teal);color:#04231e;font-weight:800;border-color:var(--teal)}
+main{max-width:860px;margin:0 auto;padding:16px 14px 110px}
+section{display:none}
+section.on{display:block;animation:fade .35s}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1}}
+.hero{background:radial-gradient(600px 300px at 80% -10%,rgba(45,212,191,.35),transparent),linear-gradient(160deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:24px;padding:24px 20px;text-align:center}
+.hero .shield{font-size:76px;filter:drop-shadow(0 8px 24px rgba(45,212,191,.45))}
+h1{font-size:30px;margin:8px 0;line-height:1.2}
+h2{font-size:24px;margin:22px 0 10px}
+h3{font-size:19px;margin:16px 0 8px}
+.sub{color:var(--mut);font-size:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px;margin:14px 0}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:560px){.grid{grid-template-columns:1fr}h1{font-size:26px}}
+.bigbtn{display:block;width:100%;background:linear-gradient(180deg,#5eead4,var(--teal));color:#04231e;border:0;border-radius:16px;padding:18px;font-size:20px;font-weight:900;cursor:pointer;min-height:64px;margin:12px 0}
+.btn{background:var(--card2);color:var(--ink);border:1px solid var(--line);border-radius:14px;padding:14px 18px;font-size:17px;cursor:pointer;min-height:54px;font-weight:700}
+.btn.gold{background:linear-gradient(180deg,#ffe08a,var(--gold));color:#3a2a00;border:0}
+.btn:active,.bigbtn:active{transform:scale(.98)}
+.row{display:flex;gap:10px;flex-wrap:wrap}
+.row .btn{flex:1}
+label{display:block;font-weight:700;margin:14px 0 6px}
+input,select,textarea{width:100%;background:#06182b;color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:14px;font-size:17px;min-height:54px}
+input:focus,select:focus,textarea:focus{outline:3px solid var(--teal)}
+.small{font-size:14px;color:var(--mut)}
+.pill{display:inline-block;padding:4px 12px;border-radius:999px;font-weight:800;font-size:14px}
+.pill.g{background:#064e3b;color:#a7f3d0}.pill.y{background:#713f12;color:#fde68a}.pill.r{background:#7f1d1d;color:#fecaca}.pill.b{background:#164e63;color:#a5f3fc}
+.semaforo{display:flex;gap:14px;align-items:center}
+.luces{background:#0a0a0a;border-radius:18px;padding:12px;display:flex;flex-direction:column;gap:8px;flex:0 0 auto}
+.luz{width:44px;height:44px;border-radius:50%;background:#2a2a2a;transition:.3s}
+.luz.r.on{background:var(--red);box-shadow:0 0 22px var(--red)}
+.luz.y.on{background:var(--yellow);box-shadow:0 0 22px var(--yellow)}
+.luz.g.on{background:var(--green);box-shadow:0 0 22px var(--green)}
+.score{font-size:52px;font-weight:900;line-height:1}
+.bar{height:18px;background:#06182b;border-radius:999px;overflow:hidden;border:1px solid var(--line)}
+.bar>i{display:block;height:100%;background:linear-gradient(90deg,var(--red),var(--yellow),var(--green));transition:width .8s}
+.finding{border-left:6px solid var(--yellow);background:rgba(255,255,255,.04);border-radius:12px;padding:12px 14px;margin:10px 0}
+.finding.r{border-color:var(--red)}.finding.g{border-color:var(--green)}
+.check{display:flex;gap:12px;align-items:flex-start;background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:14px;padding:14px;margin:10px 0;cursor:pointer}
+.check input{width:28px;height:28px;min-height:28px;flex:0 0 auto;margin-top:2px}
+.qbox{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:12px 0}
+.qbox div{background:#06182b;border:1px solid var(--line);border-radius:12px;text-align:center;padding:10px 4px;font-weight:800}
+.qbox div.win{background:#064e3b;border-color:var(--green)}
+.amp{display:flex;align-items:flex-end;gap:3px;height:120px;background:#06182b;border:1px solid var(--line);border-radius:14px;padding:10px}
+.amp i{flex:1;background:var(--teal);border-radius:4px 4px 0 0;min-height:3px;transition:height .5s}
+.amp i.win{background:var(--gold)}
+pre{background:#04101f;border:1px solid var(--line);border-radius:14px;padding:14px;overflow-x:auto;font-size:14px;line-height:1.45}
+table{width:100%;border-collapse:collapse;font-size:15px}
+td,th{border-bottom:1px solid var(--line);padding:10px 8px;text-align:left;vertical-align:top}
+.plan{border:2px solid var(--line)}
+.plan.dest{border-color:var(--gold)}
+.price{font-size:34px;font-weight:900;color:var(--gold)}
+.cert{background:linear-gradient(160deg,#fdf6e0,#f7e7b4);color:#2b2100;border:6px double #b8860b;border-radius:18px;padding:26px 20px;text-align:center}
+.cert h3{font-size:26px;margin:6px 0}
+footer{text-align:center;color:var(--mut);padding:24px 14px 40px;font-size:14px}
+.toast{position:fixed;left:14px;right:14px;bottom:18px;background:#04231e;color:#d1fae5;border:2px solid var(--teal);border-radius:16px;padding:16px;font-weight:800;text-align:center;z-index:99;display:none}
+.modal{position:fixed;inset:0;background:rgba(2,10,20,.88);z-index:90;display:none;align-items:flex-start;justify-content:center;overflow-y:auto;padding:18px 12px}
+.modal.on{display:flex}
+.sheet{background:var(--card);border:2px solid var(--gold);border-radius:22px;max-width:640px;width:100%;padding:22px}
+.kbd{background:#06182b;border:1px solid var(--line);border-radius:8px;padding:2px 8px;font-weight:800}
+@media print{header,nav,.noprint{display:none!important}section{display:none!important}#sec-cert{display:block!important}body{background:#fff}}
+</style>
+</head>
+<body>
+<script src="hv-intro.js" data-auto="on" data-sound="off"></script>
+<header>
+  <div class="logo" aria-hidden="true">🛡️</div>
+  <div class="htitle"><b>Escudo Post-Cuántico HV</b><span>Tampico · Madero · Altamira — v1.0</span></div>
+  <button class="crown" id="btnCrown" aria-label="Panel del dueño">👑</button>
+</header>
+<nav id="nav" aria-label="Secciones">
+  <button data-sec="inicio" class="on">🏠 Inicio</button>
+  <button data-sec="escaner">🔍 Escáner gratis</button>
+  <button data-sec="demo">⚛️ Demo cuántica</button>
+  <button data-sec="plan">🗺️ Plan de migración</button>
+  <button data-sec="cert">🏅 Certificado</button>
+  <button data-sec="planes">💳 Planes</button>
+  <button data-sec="ibm">🧪 IBM Quantum</button>
+  <button data-sec="ayuda">❓ Ayuda</button>
+</nav>
+<main>
+<div id="anuncio"></div>
+
+<section id="sec-inicio" class="on">
+  <div class="hero">
+    <div class="shield">🛡️⚛️</div>
+    <h1>¿Tu negocio aguanta la era cuántica?</h1>
+    <p class="sub">Revisión seria y de confianza para negocios del Golfo: contraseñas, llaves y sistemas que una computadora cuántica grande podría romper mañana — y el plan claro para cambiarlos a tiempo.</p>
+    <button class="bigbtn" onclick="go('escaner')">🔍 Revisión GRATIS de mi negocio</button>
+    <button class="btn" onclick="go('demo')" style="width:100%">⚛️ Ver cómo ataca Shor y Grover (miniatura)</button>
+    <p class="small">Sin miedo y sin humo: hoy ninguna computadora cuántica rompe las llaves reales de tu negocio. El riesgo real es que graben tus datos cifrados hoy para abrirlos años después. Por eso se empieza con inventario y plan, no con pánico.</p>
+  </div>
+  <div class="grid">
+    <div class="card"><h3>🚦 Semáforo claro</h3><p>Verde, amarillo o rojo por cada sistema: sitio web, correo, Wi-Fi, contraseñas, respaldos, firmas y pagos.</p></div>
+    <div class="card"><h3>🔑 Reemplazos oficiales</h3><p>Los estándares que ya publicó el NIST en 2024: <b>ML-KEM</b> para llaves y <b>ML-DSA / SLH-DSA</b> para firmas.</p></div>
+    <div class="card"><h3>🗺️ Plan por etapas</h3><p>Qué hacer en 30 días, en 3 meses y en un año, en palabras simples y con casillas para avanzar.</p></div>
+    <div class="card"><h3>🏅 Certificado HV</h3><p>Constancia «Negocio listo para la era cuántica» con tu nivel, fecha y folio, lista para imprimir o compartir.</p></div>
+  </div>
+  <div class="card">
+    <h3>📅 El calendario oficial, derecho</h3>
+    <table>
+      <tr><th>Cuándo</th><th>Qué pasa</th></tr>
+      <tr><td><b>2024</b></td><td>El NIST publica los estándares post-cuánticos ML-KEM (FIPS 203), ML-DSA (FIPS 204) y SLH-DSA (FIPS 205).</td></tr>
+      <tr><td><b>Después de 2030</b></td><td>El NIST marca como obsoletos RSA, curvas elípticas y demás llaves vulnerables (IR 8547).</td></tr>
+      <tr><td><b>Después de 2035</b></td><td>Esas llaves quedan prohibidas en los estándares del NIST.</td></tr>
+      <tr><td><b>Hoy</b></td><td>El peligro es «cosechar ahora, descifrar después»: datos que deben seguir secretos 5–15 años ya conviene protegerlos con llaves nuevas.</td></tr>
+    </table>
+    <p class="small">Fuentes al final, en Ayuda. Nada de esto promete romper llaves reales: las demos son miniaturas educativas.</p>
+  </div>
+  <div class="card">
+    <h3>🎁 ¿Te dieron un código de regalo?</h3>
+    <p>Si Héctor te regaló un pase, canjéalo aquí y tu plan queda gratis por el tiempo del código.</p>
+    <button class="btn gold" style="width:100%" onclick="abrirCanje()">🎁 Tengo un código de regalo</button>
+    <p id="miPlan" class="small"></p>
+  </div>
+  <div class="row noprint">
+    <button class="btn" onclick="escuchar('inicio')">🔊 Escuchar</button>
+    <button class="btn" onclick="toggleGrande()">🔠 Letra grande</button>
+    <button class="btn" onclick="toggleContraste()">◐ Contraste</button>
+  </div>
+</section>
+
+<section id="sec-escaner">
+  <h2>🔍 Escáner post-cuántico</h2>
+  <p class="sub">Contesta como está tu negocio hoy. Todo se calcula en tu celular: <b>nada se manda a ningún servidor</b> y nunca te pedimos tus contraseñas reales.</p>
+  <div class="card">
+    <label for="bizName">Nombre del negocio</label>
+    <input id="bizName" placeholder="Ej. Taller Hermanos Ruiz" autocomplete="organization">
+    <div class="grid">
+      <div><label for="bizCity">Ciudad</label>
+      <select id="bizCity"><option>Tampico</option><option>Ciudad Madero</option><option>Altamira</option><option>Otra del Golfo</option></select></div>
+      <div><label for="bizType">Giro</label>
+      <select id="bizType"><option>Tienda / abarrotes</option><option>Taller / servicios</option><option>Salud / estética</option><option>Comida / restaurante</option><option>Oficina / contabilidad</option><option>Escuela</option><option>Otro</option></select></div>
+    </div>
+    <label for="dataYears">¿Cuántos años deben seguir secretos tus datos importantes? (clientes, precios, expedientes)</label>
+    <select id="dataYears"><option value="1">1 año o menos</option><option value="5" selected>Unos 5 años</option><option value="10">Unos 10 años</option><option value="20">15 años o más</option></select>
+  </div>
+  <div id="preguntas"></div>
+  <button class="bigbtn" onclick="escanear()">🚦 Ver mi semáforo</button>
+  <div id="resultado"></div>
+</section>
+
+<section id="sec-demo">
+  <h2>⚛️ Demo cuántica en miniatura</h2>
+  <p class="sub">Dos ataques famosos, en juguete y sin peligro. Esto enseña el mecanismo; <b>no rompe llaves reales</b> ni lo intenta.</p>
+  <div class="card">
+    <h3>🧩 Shor miniatura: partir el 15</h3>
+    <p>Las llaves RSA esconden dos números primos multiplicados. Con el 15 es fácil: 3 × 5. Con un número de 600 dígitos, una computadora normal tardaría más que la edad del universo. Shor encuentra el <b>periodo</b> de una secuencia y de ahí salen los factores.</p>
+    <label for="shorN">Número de juguete</label>
+    <select id="shorN"><option value="15">15 = 3 × 5</option><option value="21">21 = 3 × 7</option><option value="35">35 = 5 × 7</option></select>
+    <button class="bigbtn" onclick="demoShor()">▶️ Correr Shor miniatura</button>
+    <div id="shorOut"></div>
+    <p class="small">Simulación educativa en tu celular del paso clásico de Shor (periodo + máximo común divisor). La parte cuántica real —superposición y transformada de Fourier— es la que acelera encontrar ese periodo en números gigantes, y necesita una máquina cuántica grande con corrección de errores que hoy no existe a esa escala.</p>
+  </div>
+  <div class="card">
+    <h3>🔎 Grover miniatura: buscar en 16 cajas</h3>
+    <p>Grover busca entre muchas opciones con raíz cuadrada de pasos: entre 16 cajas, unas 3 vueltas en vez de abrirlas todas. Contra contraseñas y AES solo <b>debilita</b>: AES-256 sigue sobrado; una contraseña corta y repetida, no.</p>
+    <button class="bigbtn" onclick="demoGrover()">▶️ Correr Grover miniatura</button>
+    <div class="amp" id="groverAmp" aria-hidden="true"></div>
+    <div class="qbox" id="groverBoxes"></div>
+    <div id="groverOut"></div>
+  </div>
+  <div class="card">
+    <h3>🔐 Probador de contraseña (local, no se guarda)</h3>
+    <p class="small">Escribe una contraseña <b>parecida</b> a las que usas, no la real. Se analiza solo en tu celular y se borra al salir de la pantalla.</p>
+    <label for="pwdTest">Contraseña de prueba</label>
+    <input id="pwdTest" type="password" autocomplete="off" placeholder="No escribas la real">
+    <button class="btn gold" style="width:100%;margin-top:12px" onclick="probarPwd()">Medir fuerza</button>
+    <div id="pwdOut"></div>
+  </div>
+</section>
+
+<section id="sec-plan">
+  <h2>🗺️ Plan de migración post-cuántica</h2>
+  <p class="sub">El mismo camino que recomiendan el NIST y las agencias: inventario primero, cambios híbridos después, sin apagar el negocio ni un día.</p>
+  <div id="planOut"></div>
+  <div class="card">
+    <h3>🔑 Tabla de reemplazos oficiales</h3>
+    <table>
+      <tr><th>Hoy (vulnerable a Shor)</th><th>Reemplazo NIST</th><th>Para qué</th></tr>
+      <tr><td>RSA, ECDH, Diffie-Hellman</td><td><b>ML-KEM</b> (FIPS 203)</td><td>Acordar llaves: HTTPS, VPN, correo cifrado</td></tr>
+      <tr><td>ECDSA, Ed25519, firmas RSA</td><td><b>ML-DSA</b> (FIPS 204)</td><td>Firmas: certificados, documentos, programas</td></tr>
+      <tr><td>Firmas de larga vida</td><td><b>SLH-DSA</b> (FIPS 205)</td><td>Respaldo basado solo en hashes</td></tr>
+      <tr><td>AES-128</td><td><b>AES-256</b></td><td>Respaldos y archivos: Grover solo debilita</td></tr>
+      <tr><td>Contraseñas cortas/repetidas</td><td><b>Frases largas únicas + 2FA</b></td><td>Cuentas del negocio</td></tr>
+    </table>
+    <p class="small">Durante la transición se usa modo <b>híbrido</b> (llave clásica + post-cuántica juntas): un atacante tendría que romper las dos. Chrome, OpenSSH y OpenSSL ya lo traen en versiones recientes — por eso actualizar programas es el primer paso barato.</p>
+  </div>
+  <div class="row noprint">
+    <button class="btn" onclick="copiarPlan()">📋 Copiar mi plan</button>
+    <button class="btn" onclick="compartirPlan()">💬 Mandar por WhatsApp</button>
+  </div>
+</section>
+
+<section id="sec-cert">
+  <h2>🏅 Certificado del negocio</h2>
+  <p class="sub">Constancia de revisión Escudo Post-Cuántico HV. Es un reconocimiento de Héctor Valencia para tu negocio, <b>no</b> un certificado oficial del NIST ni del gobierno.</p>
+  <div id="certOut"></div>
+  <div class="row noprint">
+    <button class="btn gold" onclick="descargarCert()">⬇️ Descargar imagen</button>
+    <button class="btn" onclick="window.print()">🖨️ Imprimir</button>
+  </div>
+</section>
+
+<section id="sec-planes">
+  <h2>💳 Planes y precios</h2>
+  <p class="sub">Precios justos y accesibles para la zona, poquito a poco. <b>En prueba todo está gratis</b>; el cobro está <b>por confirmar</b> hasta que Héctor active su cuenta de pagos. Nadie te cobra sin avisarte antes.</p>
+  <div id="planesOut"></div>
+  <div class="card">
+    <h3>🎁 Código de regalo</h3>
+    <p>La familia de Héctor no paga: con su código el plan queda gratis.</p>
+    <button class="btn gold" style="width:100%" onclick="abrirCanje()">🎁 Tengo un código de regalo</button>
+  </div>
+</section>
+
+<section id="sec-ibm">
+  <h2>🧪 Laboratorio IBM Quantum</h2>
+  <p class="sub">Primero simulador local (gratis, sin cuenta, en esta app). Después, si Héctor quiere, experimentos reales con los minutos gratis de IBM.</p>
+  <div class="card">
+    <h3>⏱️ Minutos gratis de IBM</h3>
+    <p>El <b>Open Plan</b> de IBM Quantum da hasta <b>10 minutos de procesador cuántico real cada 28 días</b> (tiempo de máquina, no de fila). Alcanza de sobra para circuitos de juguete como Grover de 2–3 qubits: cada experimento gasta segundos.</p>
+    <p class="small">Condiciones según la documentación de IBM consultada en diciembre de 2026; pueden cambiar y dependen de la región. Verificar al crear la cuenta.</p>
+    <h3>✅ Ruta segura, paso a paso</h3>
+    <div id="ibmSteps"></div>
+    <p><b>Regla de oro:</b> el token de IBM nunca se manda por chat ni se pega en esta app. Se guarda solo en la caja segura cuando haga falta, y Héctor crea su cuenta él mismo.</p>
+  </div>
+  <div class="card">
+    <h3>💻 Experimento listo para copiar (Qiskit)</h3>
+    <p class="small">Grover de 2 qubits que busca el estado 11. Se prueba primero en simulador local y luego, con cuenta, en hardware real.</p>
+    <pre id="qiskitCode"># Escudo Post-Cuantico HV - Grover miniatura (Qiskit)
+# (c) 2026 Hector Valencia - uso educativo
+from qiskit import QuantumCircuit
+from qiskit_aer import AerSimulator
+
+qc = QuantumCircuit(2, 2)
+qc.h([0, 1])          # superposicion: las 4 cajas a la vez
+qc.cz(0, 1)           # oraculo: marca el estado 11
+qc.h([0, 1]); qc.z([0, 1]); qc.cz(0, 1); qc.h([0, 1])  # difusion
+qc.measure([0, 1], [0, 1])
+
+sim = AerSimulator()
+print(sim.run(qc, shots=1024).result().get_counts())
+# Esperado: casi todo '11'. En hardware real habra algo de ruido.</pre>
+    <button class="btn" style="width:100%" onclick="copiarTexto(document.getElementById('qiskitCode').textContent,'Código copiado ✅')">📋 Copiar código</button>
+  </div>
+  <div class="card">
+    <h3>📓 Bitácora de experimentos</h3>
+    <label for="expNota">Anota un experimento (simulador o IBM)</label>
+    <input id="expNota" placeholder="Ej. Grover 2 qubits en simulador: salió 11">
+    <button class="btn gold" style="width:100%;margin-top:12px" onclick="guardarExp()">Guardar en bitácora</button>
+    <div id="expList"></div>
+  </div>
+</section>
+
+<section id="sec-ayuda">
+  <h2>❓ Ayuda y fuentes</h2>
+  <div class="card">
+    <h3>¿Ya me pueden hackear con una computadora cuántica?</h3>
+    <p>No a esa escala hoy. Las máquinas actuales tienen cientos o miles de qubits físicos con muchos errores; romper RSA real necesita millones de qubits lógicos corregidos. El riesgo de hoy es otro: que guarden tus datos cifrados para abrirlos cuando esa máquina exista. Por eso los datos que deben durar secretos años se protegen primero.</p>
+    <h3>¿Tengo que cambiar todo ya?</h3>
+    <p>No. Primero inventario y actualizaciones (gratis), contraseñas largas únicas con 2FA, AES-256 en respaldos, y pedir a tus proveedores (banco, punto de venta, página web) su plan post-cuántico. La migración fuerte es por etapas, híbrida, sin apagar nada.</p>
+    <h3>¿Esta app ve mis contraseñas o mis sistemas?</h3>
+    <p>No. Es un cuestionario que se calcula en tu celular. No se conecta a tus sistemas, no guarda contraseñas y no manda nada a ningún servidor. El probador de contraseña tampoco guarda lo que escribes.</p>
+    <h3>¿El certificado es oficial?</h3>
+    <p>Es una constancia de revisión de Escudo Post-Cuántico HV (Héctor Valencia), útil para mostrar a clientes que ya empezaste tu migración. No es del NIST ni del gobierno, y así lo dice el propio certificado.</p>
+  </div>
+  <div class="card">
+    <h3>📚 Fuentes consultadas</h3>
+    <ul>
+      <li>NIST, estándares FIPS 203 (ML-KEM), 204 (ML-DSA) y 205 (SLH-DSA), agosto 2024; calendario de transición IR 8547 (obsoleto tras 2030, prohibido tras 2035).</li>
+      <li>IBM Quantum, documentación del Open Plan: hasta 10 minutos de QPU por periodo de 28 días.</li>
+      <li>Fortinet y literatura técnica: Shor rompe RSA/ECC; Grover debilita AES reduciendo a la mitad la fuerza efectiva.</li>
+    </ul>
+    <p class="small">Datos de terceros con crédito, sin reclamar derechos sobre ellos. Lo original de esta app es © 2026 Héctor Valencia.</p>
+    <div class="row noprint">
+      <button class="btn" onclick="escuchar('ayuda')">🔊 Escuchar</button>
+      <button class="btn" onclick="borrarDatos()">🗑️ Borrar mis datos</button>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  🛡️ Escudo Post-Cuántico HV v1.0 · Hecho en Tampico, Tamaulipas<br>
+  <b>© 2026 Héctor Valencia</b> · Diseño y código originales · Fuentes técnicas con crédito<br>
+  Revisión educativa: no sustituye una auditoría de seguridad profesional.
+</footer>
+<div class="toast" id="toast" role="status"></div>
+
+<div class="modal" id="modalCanje"><div class="sheet">
+  <h3>🎁 Tengo un código de regalo</h3>
+  <p class="small">Escribe el código que te dio Héctor. Tu plan queda gratis por el tiempo del código.</p>
+  <label for="codigoInput">Código</label>
+  <input id="codigoInput" placeholder="ESCUDO-XXXX-XXXX" autocomplete="off" style="text-transform:uppercase">
+  <button class="bigbtn" onclick="canjear()">Activar mi pase gratis</button>
+  <button class="btn" style="width:100%" onclick="cerrarModal('modalCanje')">Cancelar</button>
+  <p id="canjeMsg"></p>
+</div></div>
+
+<div class="modal" id="modalOwner"><div class="sheet" id="ownerSheet"></div></div>
+<script>
+"use strict";
+const $=id=>document.getElementById(id);
+const LS={get(k,d){try{const v=localStorage.getItem("escudo_"+k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem("escudo_"+k,JSON.stringify(v))}catch(e){}}};
+function toast(m){const t=$("toast");t.textContent=m;t.style.display="block";clearTimeout(t._h);t._h=setTimeout(()=>t.style.display="none",3400)}
+function go(sec){document.querySelectorAll("section").forEach(s=>s.classList.toggle("on",s.id==="sec-"+sec));document.querySelectorAll("#nav button").forEach(b=>b.classList.toggle("on",b.dataset.sec===sec));window.scrollTo({top:0,behavior:"smooth"});if(sec==="plan")renderPlan();if(sec==="cert")renderCert();if(sec==="planes")renderPlanes();if(sec==="ibm")renderIBM()}
+document.querySelectorAll("#nav button").forEach(b=>b.onclick=()=>go(b.dataset.sec));
+function toggleGrande(){document.body.classList.toggle("grande");LS.set("grande",document.body.classList.contains("grande"))}
+function toggleContraste(){document.body.classList.toggle("contraste");LS.set("contraste",document.body.classList.contains("contraste"))}
+if(LS.get("grande",false))document.body.classList.add("grande");
+if(LS.get("contraste",false))document.body.classList.add("contraste");
+function escuchar(sec){try{const el=$("sec-"+sec);const txt=el.innerText.slice(0,900);speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(txt);u.lang="es-MX";u.rate=.95;speechSynthesis.speak(u)}catch(e){toast("Voz no disponible en este celular")}}
+function copiarTexto(txt,msg){if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(()=>toast(msg||"Copiado ✅")).catch(()=>fallbackCopy(txt,msg))}else fallbackCopy(txt,msg)}
+function fallbackCopy(txt,msg){const ta=document.createElement("textarea");ta.value=txt;document.body.appendChild(ta);ta.select();try{document.execCommand("copy");toast(msg||"Copiado ✅")}catch(e){toast("No se pudo copiar")}ta.remove()}
+function esc(s){return String(s||"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function hashStr(s){let h=5381;for(let i=0;i<s.length;i++)h=((h<<5)+h+s.charCodeAt(i))>>>0;return h.toString(36).toUpperCase()}
+
+/* ---------- Ajustes del dueño / precios ---------- */
+const PLANES_BASE=[
+ {id:"revision",nombre:"🔍 Revisión Escudo",desc:"Escáner completo con semáforo, hallazgos y plan de migración por etapas.",precio:0,unidad:"gratis siempre"},
+ {id:"esencial",nombre:"🛡️ Migración Esencial",desc:"Acompañamiento para actualizar programas, contraseñas + 2FA, respaldos AES-256 y pedir plan post-cuántico a tus proveedores.",precio:499,unidad:"pago único · por confirmar"},
+ {id:"protegido",nombre:"🏅 Negocio Protegido",desc:"Todo lo Esencial + revisión de certificados/firmas, modo híbrido donde aplique y certificado HV nivel Oro.",precio:1499,unidad:"pago único · por confirmar"},
+ {id:"monitoreo",nombre:"📡 Monitoreo mensual",desc:"Revisión mensual del semáforo, avisos de estándares nuevos y bitácora de avance.",precio:199,unidad:"al mes · por confirmar"}
+];
+function ajustes(){return LS.get("ajustes",{precios:{},anuncio:"",whats:""})}
+function precioPlan(p){const a=ajustes();return (a.precios&&a.precios[p.id]!=null)?a.precios[p.id]:p.precio}
+function renderAnuncio(){const a=ajustes();$("anuncio").innerHTML=a.anuncio?'<div class="card" style="border-color:var(--gold)">📣 '+esc(a.anuncio)+"</div>":""}
+function miPlanInfo(){const m=LS.get("miPlan",null);const owner=LS.get("ownerOn",false);
+ if(owner)return "👑 Pase libre de dueño activo: todo gratis para ti, Héctor.";
+ if(!m)return "Plan actual: Revisión gratis. En prueba todo está gratis; cobro por confirmar.";
+ const plan=PLANES_BASE.find(p=>p.id===m.plan);const nombre=plan?plan.nombre:m.plan;
+ if(m.vence&&Date.now()>m.vence)return "Tu pase de regalo ("+nombre+") ya venció. Pide otro código a Héctor 🎁";
+ return "🎁 Pase de regalo activo: "+nombre+(m.vence?" hasta el "+new Date(m.vence).toLocaleDateString("es-MX"):" sin vencimiento")+"."}
+function renderPlanes(){$("planesOut").innerHTML=PLANES_BASE.map(p=>'<div class="card plan'+(p.id==="protegido"?" dest":"")+'"><h3>'+p.nombre+"</h3><p>"+p.desc+'</p><div class="price">'+(precioPlan(p)===0?"GRATIS":"$"+precioPlan(p).toLocaleString("es-MX")+" MXN")+'</div><p class="small">'+p.unidad+" · En prueba: gratis · Cobro por confirmar</p>"+(p.id==="revision"?'<button class="btn gold" style="width:100%" onclick="go(\'escaner\')">Empezar mi revisión gratis</button>':'<button class="btn" style="width:100%" onclick="quieroPlan(\''+p.id+'\')">Quiero este plan</button>')+"</div>").join("");$("miPlan").textContent=miPlanInfo()}
+function quieroPlan(id){const p=PLANES_BASE.find(x=>x.id===id);const a=ajustes();const msg="Hola Héctor, soy de un negocio en "+($("bizCity")?$("bizCity").value:"Tampico")+". Quiero el plan "+p.nombre+" del Escudo Post-Cuántico HV ($"+precioPlan(p)+" MXN, "+p.unidad+"). ¿Me ayudas a empezar?";
+ if(a.whats){window.open("https://wa.me/"+a.whats.replace(/\D/g,"")+"?text="+encodeURIComponent(msg),"_blank")}
+ else{copiarTexto(msg,"Mensaje listo copiado ✅ Pégalo en WhatsApp para Héctor");toast("WhatsApp de contacto: por confirmar. Mensaje copiado ✅")}}
+
+/* ---------- Escáner ---------- */
+const PREGUNTAS=[
+ {id:"web",icon:"🌐",titulo:"Página web / tienda en línea",q:"¿Cómo entra la gente a tu página?",opts:[
+   {t:"No tengo página",s:70,c:"y",f:"Sin página no hay certificado que migrar, pero tu correo y pagos sí cuentan.",r:"Al crearla, pide HTTPS moderno con soporte híbrido ML-KEM."},
+   {t:"HTTPS con certificado RSA o ECDSA clásico",s:45,c:"y",f:"El certificado clásico es vulnerable a Shor a futuro; el tráfico grabado hoy podría abrirse después.",r:"Pide a tu proveedor TLS híbrido X25519+ML-KEM-768 y certificado con plan ML-DSA."},
+   {t:"HTTPS actualizado, proveedor con plan post-cuántico",s:90,c:"g",f:"Vas por buen camino: proveedor atento a la migración.",r:"Confirma por escrito la fecha de modo híbrido ML-KEM."},
+   {t:"No sé",s:35,c:"r",f:"No saber es el primer riesgo: sin inventario no hay plan.",r:"Revisión gratis: identificamos tu certificado y proveedor."}]},
+ {id:"pass",icon:"🔑",titulo:"Contraseñas del negocio",q:"¿Cómo son las contraseñas de correo, banco y punto de venta?",opts:[
+   {t:"Cortas o la misma en todo",s:15,c:"r",f:"Grover acelera la adivinación y, peor, una filtración abre todo. Es el riesgo número uno hoy, sin cuántica.",r:"Frases largas únicas por cuenta + administrador de contraseñas + 2FA."},
+   {t:"Largas pero repetidas en varias cuentas",s:45,c:"y",f:"Larga ayuda contra Grover; repetida sigue siendo una sola llave para todo.",r:"Una frase única por cuenta importante; activa 2FA."},
+   {t:"Frases largas únicas + verificación en dos pasos (2FA)",s:95,c:"g",f:"Excelente: así se defiende contra Grover y contra filtraciones.",r:"Mantén 2FA y revisa accesos cada mes."}]},
+ {id:"wifi",icon:"📶",titulo:"Wi-Fi del negocio",q:"¿Qué seguridad tiene tu Wi-Fi?",opts:[
+   {t:"Abierto o clave pegada en la pared para todos",s:20,c:"r",f:"Cualquiera entra a tu red y ve equipos del negocio.",r:"WPA3 o WPA2 con clave larga, red de invitados separada."},
+   {t:"WPA2 con clave larga, una sola red",s:60,c:"y",f:"Aceptable; falta separar clientes de la caja/computadora.",r:"Red de invitados aparte y clave distinta para el negocio."},
+   {t:"WPA3, red de invitados separada",s:92,c:"g",f:"Muy bien: red ordenada y moderna.",r:"Actualiza el módem/router cuando el proveedor lo ofrezca."}]},
+ {id:"backup",icon:"💾",titulo:"Respaldos",q:"¿Cómo respaldas ventas, clientes e inventario?",opts:[
+   {t:"No respaldo / solo en la misma computadora",s:15,c:"r",f:"Un virus o falla y se pierde el negocio en papel. Riesgo hoy, no cuántico.",r:"Copia automática cifrada AES-256 fuera del local (nube o disco guardado)."},
+   {t:"USB o disco sin cifrar",s:45,c:"y",f:"Hay copia, pero si se pierde el disco, se pierden los datos de clientes.",r:"Cifra el respaldo con AES-256 y frase larga."},
+   {t:"Nube o disco cifrado AES-256, probado que restaura",s:95,c:"g",f:"AES-256 aguanta a Grover con holgura. Así se hace.",r:"Prueba restaurar cada 3 meses."}]},
+ {id:"firma",icon:"✍️",titulo:"Firma electrónica / facturación",q:"¿Usas e.firma, certificados o firmas digitales?",opts:[
+   {t:"No uso",s:75,c:"y",f:"Sin firmas digitales, menos que migrar por ahora.",r:"Cuando la uses, pregunta por vigencia y algoritmo."},
+   {t:"Sí, certificados RSA clásicos (e.firma, etc.)",s:50,c:"y",f:"Las firmas RSA/ECDSA son vulnerables a Shor a futuro; documentos firmados hoy deben valer años.",r:"Guarda evidencia de fecha (sellos de tiempo) y sigue los avisos del SAT/proveedor sobre ML-DSA."},
+   {t:"Sí, y mi proveedor ya anunció plan post-cuántico",s:90,c:"g",f:"Proveedor preparado: pide el plan por escrito.",r:"Anota fechas de renovación y migración."}]},
+ {id:"pagos",icon:"💳",titulo:"Pagos y banco",q:"¿Cómo cobras y cómo entras al banco?",opts:[
+   {t:"Solo efectivo",s:70,c:"y",f:"Poco riesgo digital, pero pierdes ventas y registro.",r:"Al aceptar tarjeta, usa terminal de proveedor grande y actualizado."},
+   {t:"Terminal / app de banco con 2FA y app actualizada",s:88,c:"g",f:"Los bancos y procesadores grandes ya migran por su lado; tu parte es 2FA y actualizar.",r:"Pregunta a tu banco su plan post-cuántico y guárdalo."},
+   {t:"Comparto claves del banco con empleados",s:20,c:"r",f:"Compartir la clave bancaria es riesgo inmediato, cuántico o no.",r:"Cada quien su acceso con permisos; nunca la clave principal."}]},
+ {id:"equipos",icon:"💻",titulo:"Computadoras y programas",q:"¿Qué tan actualizados están tus equipos?",opts:[
+   {t:"Windows/programas viejos sin actualizar",s:25,c:"r",f:"Sin actualizaciones no llega el modo híbrido post-cuántico ni parches normales.",r:"Actualiza sistema y navegador; retira lo que ya no tenga soporte."},
+   {t:"Actualizo de vez en cuando",s:60,c:"y",f:"Vas a medias: las versiones nuevas ya traen ML-KEM híbrido en navegador/SSH.",r:"Activa actualizaciones automáticas."},
+   {t:"Todo actualizado automáticamente",s:95,c:"g",f:"Perfecto: recibes la migración casi sin darte cuenta.",r:"Revisa cada mes que siga automático."}]},
+ {id:"datos",icon:"🗂️",titulo:"Datos de clientes",q:"¿Dónde guardas datos de clientes (teléfonos, expedientes, fiado)?",opts:[
+   {t:"Libreta / hojas sueltas",s:55,c:"y",f:"No es cuántico, pero se pierde o lo ve cualquiera.",r:"Pásalo a archivo cifrado con respaldo; la libreta bajo llave."},
+   {t:"Excel/archivo sin clave en la computadora",s:35,c:"r",f:"Si entra un virus o roban el equipo, se van los datos de tus clientes.",r:"Archivo cifrado AES-256 o sistema con cuentas y 2FA."},
+   {t:"Sistema con cuentas, 2FA y respaldo cifrado",s:92,c:"g",f:"Datos cuidados hoy y listos para migrar llaves mañana.",r:"Pregunta al proveedor por ML-KEM híbrido."}]}
+];
+function renderPreguntas(){$("preguntas").innerHTML=PREGUNTAS.map((p,i)=>'<div class="card"><h3>'+p.icon+" "+p.titulo+'</h3><label for="q_'+p.id+'">'+p.q+'</label><select id="q_'+p.id+'">'+p.opts.map((o,j)=>'<option value="'+j+'">'+o.t+"</option>").join("")+"</select></div>").join("")}
+function escanear(){
+ const nombre=($("bizName").value||"Mi negocio").trim()||"Mi negocio";
+ const ciudad=$("bizCity").value, giro=$("bizType").value, years=parseInt($("dataYears").value,10);
+ let total=0;const hallazgos=[];
+ PREGUNTAS.forEach(p=>{const idx=parseInt($("q_"+p.id).value,10);const o=p.opts[idx];total+=o.s;hallazgos.push({icon:p.icon,titulo:p.titulo,resp:o.t,score:o.s,color:o.c,f:o.f,r:o.r})});
+ let score=Math.round(total/PREGUNTAS.length);
+ const hndl=years>=10?"alto":years>=5?"medio":"bajo";
+ if(hndl==="alto")score=Math.max(5,score-8); else if(hndl==="medio")score=Math.max(5,score-4);
+ const nivel=score>=80?{c:"g",t:"VERDE — Listo para la era cuántica",emoji:"🟢"}:score>=55?{c:"y",t:"AMARILLO — En camino, a migrar por etapas",emoji:"🟡"}:{c:"r",t:"ROJO — A proteger ya, paso a paso",emoji:"🔴"};
+ const res={nombre,ciudad,giro,years,score,nivel:nivel.t,color:nivel.c,hndl,hallazgos,fecha:new Date().toISOString(),folio:"HV-"+hashStr(nombre+ciudad+Date.now())};
+ LS.set("ultimoEscaneo",res);
+ LS.set("conteoEscaneos",(LS.get("conteoEscaneos",0)||0)+1);
+ $("resultado").innerHTML='<div class="card"><div class="semaforo"><div class="luces"><div class="luz r'+(nivel.c==="r"?" on":"")+'"></div><div class="luz y'+(nivel.c==="y"?" on":"")+'"></div><div class="luz g'+(nivel.c==="g"?" on":"")+'"></div></div><div><div class="score">'+score+'<span style="font-size:22px;color:var(--mut)">/100</span></div><span class="pill '+nivel.c+'">'+nivel.emoji+" "+nivel.t+'</span><p>'+esc(nombre)+" · "+esc(giro)+" · "+esc(ciudad)+'<br><span class="small">Riesgo «cosechar ahora, descifrar después»: <b>'+hndl+"</b> (tus datos deben durar ~"+years+" años) · Folio "+res.folio+"</span></p></div></div>"
+ +'<div class="bar" style="margin-top:14px"><i style="width:'+score+'%"></i></div>'
+ +hallazgos.map(h=>'<div class="finding '+h.color+'"><b>'+h.icon+" "+h.titulo+'</b> <span class="pill '+h.color+'">'+h.score+'/100</span><br><span class="small">Hoy: '+esc(h.resp)+"</span><br>"+h.f+"<br><b>→ Paso:</b> "+h.r+"</div>").join("")
+ +'<div class="row noprint"><button class="btn gold" onclick="go(\'plan\')">🗺️ Ver mi plan de migración</button><button class="btn" onclick="go(\'cert\')">🏅 Mi certificado</button></div>'
+ +'<div class="row noprint"><button class="btn" onclick="copiarReporte()">📋 Copiar reporte</button><button class="btn" onclick="compartirReporte()">💬 WhatsApp</button></div></div>';
+ try{$("resultado").scrollIntoView({behavior:"smooth"})}catch(e){}
+ toast("Semáforo listo 🚦 "+nivel.emoji+" "+score+"/100");
+}
+function textoReporte(){const r=LS.get("ultimoEscaneo",null);if(!r)return "Aún no hago mi revisión en Escudo Post-Cuántico HV.";
+ return "🛡️ Escudo Post-Cuántico HV — Reporte\nNegocio: "+r.nombre+" ("+r.giro+", "+r.ciudad+")\nSemáforo: "+r.nivel+" — "+r.score+"/100\nRiesgo cosechar-ahora-descifrar-después: "+r.hndl+"\nFolio: "+r.folio+"\n\nHallazgos:\n"+r.hallazgos.map(h=>h.icon+" "+h.titulo+" ("+h.score+"/100): "+h.r).join("\n")+"\n\nRevisión educativa © 2026 Héctor Valencia. No sustituye auditoría profesional."}
+function copiarReporte(){copiarTexto(textoReporte(),"Reporte copiado ✅")}
+function compartirReporte(){window.open("https://wa.me/?text="+encodeURIComponent(textoReporte()),"_blank")}
+
+/* ---------- Demos ---------- */
+function gcd(a,b){while(b){const t=a%b;a=b;b=t}return a}
+function demoShor(){
+ const N=parseInt($("shorN").value,10);const a=N===15?7:2;
+ let seq=[],v=1;for(let x=0;x<12;x++){seq.push(v);v=(v*a)%N}
+ let r=0;for(let i=1;i<seq.length;i++){if(seq[i]===1){r=i;break}}
+ let out='<div class="finding g"><b>Paso 1 — Secuencia:</b> '+a+"<sup>x</sup> mod "+N+" = "+seq.slice(0,r+1).join(", ")+'… se repite cada <b>r = '+r+"</b> (el periodo).</div>";
+ if(r%2===0){const m=Math.pow(a,r/2);const f1=gcd(m-1,N),f2=gcd(m+1,N);
+  out+='<div class="finding g"><b>Paso 2 — Factores:</b> mcd('+a+"<sup>"+(r/2)+"</sup>−1, "+N+") = <b>"+f1+"</b> y mcd("+a+"<sup>"+(r/2)+"</sup>+1, "+N+") = <b>"+f2+"</b>.</div>"
+  +'<div class="finding g"><b>✅ '+N+" = "+f1+" × "+f2+"</b> — así parte Shor un número. Con RSA real el número tiene ~600 dígitos y encontrar el periodo es lo que hace la parte cuántica.</div>";
+ }else{out+='<div class="finding y">Periodo impar: se elige otra base y se repite (así trabaja el algoritmo real).</div>'}
+ $("shorOut").innerHTML=out;toast("Shor miniatura listo 🧩");
+}
+function demoGrover(){
+ const N=16,win=11;let amps=new Array(N).fill(1/Math.sqrt(N));
+ const boxes=$("groverBoxes"),ampEl=$("groverAmp"),out=$("groverOut");
+ function draw(step){ampEl.innerHTML=amps.map((v,i)=>'<i class="'+(i===win?"win":"")+'" style="height:'+Math.max(3,Math.round(Math.abs(v)*100))+'%"></i>').join("");
+  boxes.innerHTML=amps.map((v,i)=>'<div class="'+(step>=3&&i===win?"win":"")+'">'+(step>=3&&i===win?"🎯":"📦")+"<br>"+Math.round(v*v*100)+"%</div>").join("");
+  out.innerHTML='<p><b>Vuelta '+step+" de 3:</b> la caja marcada (dorada) tiene <b>"+Math.round(amps[win]*amps[win]*100)+"%</b> de probabilidad. "+(step>=3?"✅ Grover la encontró en 3 vueltas en vez de abrir 16 cajas. Contra AES-256 seguiría siendo imposible en la práctica: solo debilita, no rompe.":"Cada vuelta amplifica la respuesta correcta.")+"</p>"}
+ let step=0;draw(0);
+ const iv=setInterval(()=>{step++;
+  amps[win]=-amps[win];const mean=amps.reduce((s,v)=>s+v,0)/N;amps=amps.map(v=>2*mean-v);
+  draw(step);if(step>=3)clearInterval(iv);
+ },1100);
+}
+function probarPwd(){
+ const p=$("pwdTest").value;const out=$("pwdOut");
+ if(!p){out.innerHTML='<p class="small">Escribe una contraseña de prueba primero.</p>';return}
+ let pool=0;if(/[a-z]/.test(p))pool+=26;if(/[A-Z]/.test(p))pool+=26;if(/\d/.test(p))pool+=10;if(/[^A-Za-z0-9]/.test(p))pool+=32;
+ const bits=Math.round(p.length*Math.log2(pool||1));
+ const comun=/1234|password|contrasena|qwerty|tampico|futbol|admin/i.test(p);
+ const nivel=bits>=80&&!comun?{c:"g",t:"Fuerte 🟢"}:bits>=55&&!comun?{c:"y",t:"Regular 🟡"}:{c:"r",t:"Débil 🔴"};
+ out.innerHTML='<div class="finding '+nivel.c+'"><b>'+nivel.t+"</b> — unos "+bits+" bits de fuerza clásica; Grover la dejaría en ~"+Math.round(bits/2)+" bits efectivos."+(comun?"<br>⚠️ Contiene una palabra común: eso la debilita mucho más que la cuántica.":"")+"<br><b>→</b> Frase larga única (4–5 palabras) + 2FA es la defensa real. Esta prueba no se guardó.</div>";
+ $("pwdTest").value="";
+}
+
+/* ---------- Plan ---------- */
+function renderPlan(){
+ const r=LS.get("ultimoEscaneo",null);
+ const checks=LS.get("planChecks",{});
+ const fases=[
+  {t:"🌱 Primeros 30 días — gratis y sin apagar nada",items:["Inventario: anota dónde usas llaves (página, correo, banco, terminal, e.firma, respaldos).","Actualizaciones automáticas en computadoras, celular y navegador.","Frases largas únicas + 2FA en correo, banco y punto de venta.","Respaldo cifrado AES-256 fuera del local y prueba que restaura.","Wi-Fi WPA3/WPA2 con clave larga y red de invitados separada."]},
+  {t:"🛠️ 1 a 3 meses — pedir y ajustar",items:["Pregunta por escrito a tu proveedor web/banco/terminal: ¿ya soportan ML-KEM híbrido? ¿desde cuándo?","Certificado HTTPS moderno; si tu proveedor no tiene plan, cotiza uno que sí.","Cuentas separadas por empleado con permisos; nadie comparte la clave principal.","Datos de clientes en sistema con cuentas y 2FA, no en Excel sin clave."]},
+  {t:"🏅 3 a 12 meses — migración híbrida",items:["Activar TLS híbrido X25519+ML-KEM-768 donde el proveedor lo ofrezca.","Firmas: seguir avisos oficiales para ML-DSA; guardar sellos de tiempo de documentos importantes.","Repetir el escáforo Escudo HV y subir de nivel en el certificado.","Capacitar al equipo: nadie comparte claves, todo con 2FA."]},
+  {t:"📡 Cada año — mantenerse listo",items:["Revisar el calendario NIST (obsoleto tras 2030, prohibido tras 2035) y renovaciones.","Cambiar llaves y contraseñas importantes; revisar accesos de ex-empleados.","Bitácora de avance guardada con el certificado."]}
+ ];
+ let html="";
+ if(r)html+='<div class="card"><b>'+esc(r.nombre)+"</b> · "+esc(r.nivel)+" · "+r.score+"/100 · Folio "+r.folio+'<br><span class="small">Plan generado desde tu escáner. Marca las casillas conforme avances; se guardan en tu celular.</span></div>';
+ else html+='<div class="card">Aún no haces tu escáner: <button class="btn gold" onclick="go(\'escaner\')">🔍 Revisión gratis</button><p class="small">El plan general de abajo sirve igual para empezar.</p></div>';
+ fases.forEach((f,fi)=>{html+='<div class="card"><h3>'+f.t+"</h3>"+f.items.map((it,ii)=>{const key=fi+"_"+ii;return '<label class="check"><input type="checkbox" data-key="'+key+'" '+(checks[key]?"checked":"")+' onchange="toggleCheck(this)"><span>'+it+"</span></label>"}).join("")+"</div>"});
+ $("planOut").innerHTML=html;
+}
+function toggleCheck(el){const c=LS.get("planChecks",{});c[el.dataset.key]=el.checked;LS.set("planChecks",c);toast(el.checked?"Avance guardado ✅":"Casilla desmarcada")}
+function textoPlan(){const r=LS.get("ultimoEscaneo",null);const c=LS.get("planChecks",{});
+ return "🗺️ Plan de migración post-cuántica — Escudo HV\n"+(r?"Negocio: "+r.nombre+" · "+r.nivel+" ("+r.score+"/100) · Folio "+r.folio+"\n":"")+"\n30 días: inventario, actualizaciones automáticas, frases únicas + 2FA, respaldo AES-256, Wi-Fi separado.\n1–3 meses: pedir plan ML-KEM híbrido a proveedores, certificado moderno, cuentas por empleado.\n3–12 meses: activar híbrido X25519+ML-KEM-768, firmas ML-DSA según avisos, repetir escáner.\nCada año: calendario NIST 2030/2035, rotar llaves, bitácora.\nCasillas avanzadas: "+Object.values(c).filter(Boolean).length+"\n© 2026 Héctor Valencia"}
+function copiarPlan(){copiarTexto(textoPlan(),"Plan copiado ✅")}
+function compartirPlan(){window.open("https://wa.me/?text="+encodeURIComponent(textoPlan()),"_blank")}
+
+/* ---------- Certificado ---------- */
+function nivelCert(score){return score>=80?"ORO 🏅":score>=55?"PLATA 🥈":"BRONCE 🥉 — en camino"}
+function renderCert(){
+ const r=LS.get("ultimoEscaneo",null);
+ if(!r){$("certOut").innerHTML='<div class="card">Primero haz tu revisión gratis y aquí nace tu certificado.<br><br><button class="btn gold" style="width:100%" onclick="go(\'escaner\')">🔍 Empezar revisión gratis</button></div>';return}
+ const fecha=new Date(r.fecha).toLocaleDateString("es-MX",{day:"numeric",month:"long",year:"numeric"});
+ $("certOut").innerHTML='<div class="cert" id="certBox"><div style="font-size:56px">🛡️🏅</div><div class="small" style="color:#6b5410">ESCUDO POST-CUÁNTICO HV · TAMPICO · MADERO · ALTAMIRA</div><h3>Negocio listo para la era cuántica</h3><p>Se reconoce a</p><div style="font-size:28px;font-weight:900">'+esc(r.nombre)+'</div><p>'+esc(r.giro)+" · "+esc(r.ciudad)+"</p><p><b>Nivel "+nivelCert(r.score)+"</b> · Semáforo "+r.score+"/100 · "+esc(r.nivel)+"</p><p>"+fecha+" · Folio "+r.folio+"</p><p class=\"small\" style=\"color:#6b5410\">Constancia de revisión Escudo Post-Cuántico HV. No es certificado oficial del NIST ni del gobierno.<br><b>© 2026 Héctor Valencia</b></p></div>";
+}
+function descargarCert(){
+ const r=LS.get("ultimoEscaneo",null);if(!r){toast("Primero haz tu revisión gratis 🔍");go("escaner");return}
+ const cv=document.createElement("canvas");cv.width=1200;cv.height=850;const x=cv.getContext("2d");
+ x.fillStyle="#fdf6e0";x.fillRect(0,0,1200,850);x.strokeStyle="#b8860b";x.lineWidth=10;x.strokeRect(30,30,1140,790);x.lineWidth=3;x.strokeRect(55,55,1090,740);
+ x.fillStyle="#2b2100";x.textAlign="center";
+ x.font="90px serif";x.fillText("🛡️",600,180);
+ x.font="bold 30px sans-serif";x.fillStyle="#6b5410";x.fillText("ESCUDO POST-CUÁNTICO HV",600,240);
+ x.font="bold 54px sans-serif";x.fillStyle="#2b2100";x.fillText("Negocio listo para la era cuántica",600,320);
+ x.font="30px sans-serif";x.fillText("Se reconoce a",600,390);
+ x.font="bold 56px sans-serif";x.fillText(r.nombre.slice(0,34),600,465);
+ x.font="30px sans-serif";x.fillText(r.giro+" · "+r.ciudad,600,525);
+ x.font="bold 36px sans-serif";x.fillText("Nivel "+nivelCert(r.score).replace(/[^\wÁÉÍÓÚÑ -]/g,"")+" · "+r.score+"/100",600,600);
+ x.font="28px sans-serif";x.fillText(new Date(r.fecha).toLocaleDateString("es-MX")+" · Folio "+r.folio,600,665);
+ x.font="22px sans-serif";x.fillStyle="#6b5410";x.fillText("Constancia de revisión HV. No es certificado oficial del NIST ni del gobierno.",600,730);
+ x.font="bold 26px sans-serif";x.fillText("© 2026 Héctor Valencia",600,780);
+ const a=document.createElement("a");a.download="certificado-escudo-hv.png";a.href=cv.toDataURL("image/png");a.click();
+ toast("Certificado descargado 🏅");
+}
+
+/* ---------- IBM ---------- */
+function renderIBM(){
+ const steps=["1. Primero practica aquí: demos Shor/Grover y el código Qiskit en simulador local.","2. Héctor crea su cuenta en IBM Quantum él mismo (Open Plan gratis, 10 min/28 días) y verifica región y condiciones.","3. El token se guarda solo en la caja segura, nunca por chat ni en esta app.","4. Se corre el circuito chico en hardware real y se anota el resultado en la bitácora.","5. Se comparan simulador vs. hardware real: el ruido también enseña."];
+ const c=LS.get("ibmChecks",{});
+ $("ibmSteps").innerHTML=steps.map((s,i)=>'<label class="check"><input type="checkbox" '+(c[i]?"checked":"")+' onchange="toggleIBM('+i+',this.checked)"><span>'+s+"</span></label>").join("");
+ const exps=LS.get("experimentos",[]);
+ $("expList").innerHTML=exps.length?exps.slice().reverse().map(e=>'<div class="finding g"><span class="small">'+new Date(e.fecha).toLocaleString("es-MX")+"</span><br>"+esc(e.nota)+"</div>").join(""):'<p class="small">Sin experimentos anotados todavía.</p>';
+}
+function toggleIBM(i,v){const c=LS.get("ibmChecks",{});c[i]=v;LS.set("ibmChecks",c)}
+function guardarExp(){const n=$("expNota").value.trim();if(!n){toast("Escribe la nota del experimento");return}const exps=LS.get("experimentos",[]);exps.push({nota:n,fecha:new Date().toISOString()});LS.set("experimentos",exps);$("expNota").value="";renderIBM();toast("Guardado en bitácora 📓")}
+
+/* ---------- Códigos de regalo ---------- */
+const DUR={d30:{t:"30 días",ms:30*864e5},m6:{t:"6 meses",ms:182*864e5},a1:{t:"1 año",ms:365*864e5},siempre:{t:"sin vencimiento",ms:0}};
+function firmaCodigo(payload){return hashStr("ESCUDO-HV-2026|"+payload).slice(0,4)}
+function generarCodigo(plan,dur,usos,nota){
+ const rand=Math.random().toString(36).slice(2,6).toUpperCase();
+ const payload=plan+"."+dur+"."+usos+"."+rand;
+ const code=("ESCUDO-"+payload.replace(/\./g,"-")+"-"+firmaCodigo(payload)).toUpperCase();
+ const lista=LS.get("codigos",[]);lista.push({code,plan,dur,usos,nota:nota||"",activo:true,creado:new Date().toISOString(),canjes:0});
+ LS.set("codigos",lista);return code;
+}
+function abrirCanje(){$("modalCanje").classList.add("on");$("canjeMsg").textContent=""}
+function cerrarModal(id){$(id).classList.remove("on")}
+function canjear(){
+ const raw=$("codigoInput").value.trim().toUpperCase();const msg=$("canjeMsg");
+ const m=raw.match(/^ESCUDO-([A-Z]+)-(D30|M6|A1|SIEMPRE)-(\d+)-([A-Z0-9]{4})-([A-Z0-9]{4})$/);
+ if(!m){msg.innerHTML='<span class="pill r">Código no válido</span> Revisa que esté completo, como ESCUDO-XXXX-XXXX.';return}
+ const payload=m[1].toLowerCase()+"."+m[2].toLowerCase()+"."+m[3]+"."+m[4];
+ if(firmaCodigo(payload)!==m[5]){msg.innerHTML='<span class="pill r">Código falso o mal copiado</span> Pídele a Héctor que te lo reenvíe.';return}
+ const lista=LS.get("codigos",[]);const local=lista.find(c=>c.code===raw);
+ if(local&&!local.activo){msg.innerHTML='<span class="pill r">Código apagado</span> Héctor lo desactivó. Pídele uno nuevo 🎁';return}
+ const canjeados=LS.get("canjeados",{});
+ if((canjeados[raw]||0)>=parseInt(m[3],10)){msg.innerHTML='<span class="pill r">Código ya usado</span> Alcanzó su límite de usos en este celular.';return}
+ canjeados[raw]=(canjeados[raw]||0)+1;LS.set("canjeados",canjeados);
+ if(local){local.canjes=(local.canjes||0)+1;LS.set("codigos",lista)}
+ const dur=DUR[m[2].toLowerCase()];
+ LS.set("miPlan",{plan:m[1].toLowerCase(),vence:dur.ms?Date.now()+dur.ms:0,codigo:raw});
+ const plan=PLANES_BASE.find(p=>p.id===m[1].toLowerCase());
+ msg.innerHTML='<span class="pill g">🎉 ¡Pase activado!</span> '+(plan?plan.nombre:m[1])+" gratis "+dur.t+".";
+ $("miPlan").textContent=miPlanInfo();toast("🎁 Pase de regalo activado");
+ setTimeout(()=>cerrarModal("modalCanje"),1800);
+}
+
+/* ---------- Panel del dueño ---------- */
+$("btnCrown").onclick=abrirOwner;
+function abrirOwner(){$("modalOwner").classList.add("on");renderOwner()}
+function pinHash(pin){return hashStr("PIN-ESCUDO|"+pin)+hashStr(pin+"|HV2026")}
+function renderOwner(){
+ const sheet=$("ownerSheet");const pinGuardado=LS.get("pinHash",null);const on=LS.get("ownerOn",false);
+ if(!pinGuardado){sheet.innerHTML='<h3>👑 Panel del dueño</h3><p>Héctor, crea tu PIN de dueño (4–8 números). Vive solo en este celular, nunca lo mandes por chat. Con tu PIN tienes <b>pase libre</b> a todo, sin cargos ocultos.</p><label for="pinNuevo">PIN nuevo</label><input id="pinNuevo" type="password" inputmode="numeric" maxlength="8" placeholder="••••"><label for="pinNuevo2">Repítelo</label><input id="pinNuevo2" type="password" inputmode="numeric" maxlength="8" placeholder="••••"><button class="bigbtn" onclick="crearPin()">Crear mi PIN 👑</button><button class="btn" style="width:100%" onclick="cerrarModal(\'modalOwner\')">Cancelar</button>';return}
+ if(!on){sheet.innerHTML='<h3>👑 Panel del dueño</h3><p class="small">Entra con tu PIN, Héctor. Tu pase libre y tus códigos viven aquí.</p><label for="pinEntra">Tu PIN</label><input id="pinEntra" type="password" inputmode="numeric" maxlength="8" placeholder="••••"><button class="bigbtn" onclick="entrarPin()">Entrar 👑</button><button class="btn" style="width:100%" onclick="cerrarModal(\'modalOwner\')">Cancelar</button><p id="pinMsg"></p>';return}
+ const a=ajustes();const codigos=LS.get("codigos",[]);
+ sheet.innerHTML='<h3>👑 Panel del dueño — Héctor Valencia</h3>'
+ +'<p><span class="pill g">Pase libre activo</span> <span class="small">Todo gratis para ti, sin cargos ocultos. Revisiones hechas en este celular: <b>'+(LS.get("conteoEscaneos",0)||0)+"</b></span></p>"
+ +'<h3>🎁 Generar código de regalo</h3><label for="gPlan">Plan</label><select id="gPlan">'+PLANES_BASE.filter(p=>p.id!=="revision").map(p=>'<option value="'+p.id+'">'+p.nombre+"</option>").join("")+'</select>'
+ +'<label for="gDur">Duración</label><select id="gDur"><option value="d30">30 días</option><option value="m6">6 meses</option><option value="a1" selected>1 año</option><option value="siempre">Sin vencimiento</option></select>'
+ +'<label for="gUsos">Usos</label><select id="gUsos"><option>1</option><option>2</option><option>3</option><option>5</option><option>10</option></select>'
+ +'<label for="gNota">¿Para quién es? (nota solo tuya)</label><input id="gNota" placeholder="Ej. Para mi familia">'
+ +'<button class="bigbtn" onclick="crearCodigoUI()">🎁 Generar código</button><div id="codigoNuevo"></div>'
+ +'<h3>📋 Mis códigos</h3>'+(codigos.length?codigos.slice().reverse().map((c,i)=>{const idx=codigos.length-1-i;const plan=PLANES_BASE.find(p=>p.id===c.plan);return '<div class="finding '+(c.activo?"g":"r")+'"><span class="kbd">'+c.code+"</span><br><span class=\"small\">"+(plan?plan.nombre:c.plan)+" · "+DUR[c.dur].t+" · "+c.usos+" uso(s) · canjes aquí: "+(c.canjes||0)+(c.nota?" · "+esc(c.nota):"")+"</span><div class=\"row\" style=\"margin-top:8px\"><button class=\"btn\" onclick=\"copiarTexto('"+c.code+"','Código copiado ✅')\">📋 Copiar</button><button class=\"btn\" onclick=\"whatsCodigo('"+c.code+"')\">💬 WhatsApp</button><button class=\"btn\" onclick=\"toggleCodigo("+idx+")\">"+(c.activo?"🔴 Apagar":"🟢 Encender")+"</button></div></div>"}).join(""):'<p class="small">Aún no generas códigos.</p>')
+ +'<p class="small">Validación local con firma: funciona sin internet. El control anti-reuso entre muchos celulares llega con servidor al publicar; aquí los usos se cuentan en cada celular.</p>'
+ +'<h3>💲 Precios (solo tú los cambias)</h3>'+PLANES_BASE.filter(p=>p.id!=="revision").map(p=>'<label for="precio_'+p.id+'">'+p.nombre+" ("+p.unidad+')</label><input id="precio_'+p.id+'" type="number" min="0" value="'+precioPlan(p)+'">').join("")
+ +'<label for="ajWhats">Tu WhatsApp de contacto (10 dígitos, vacío = por confirmar)</label><input id="ajWhats" inputmode="tel" value="'+esc(a.whats||"")+'" placeholder="Por confirmar">'
+ +'<label for="ajAnuncio">Anuncio en portada (vacío = ninguno)</label><input id="ajAnuncio" value="'+esc(a.anuncio||"")+'" placeholder="Ej. Revisión gratis esta semana en Tampico">'
+ +'<button class="btn gold" style="width:100%;margin-top:14px" onclick="guardarAjustes()">Guardar precios y ajustes</button>'
+ +'<div class="row" style="margin-top:12px"><button class="btn" onclick="salirOwner()">🔒 Salir del panel</button><button class="btn" onclick="cerrarModal(\'modalOwner\')">Cerrar</button></div>';
+}
+function crearPin(){const p1=$("pinNuevo").value.trim(),p2=$("pinNuevo2").value.trim();
+ if(!/^\d{4,8}$/.test(p1)){toast("PIN de 4 a 8 números");return}
+ if(p1!==p2){toast("Los PIN no coinciden");return}
+ LS.set("pinHash",pinHash(p1));LS.set("ownerOn",true);renderOwner();$("miPlan").textContent=miPlanInfo();toast("👑 PIN creado. Pase libre activo, Héctor")}
+function entrarPin(){const p=$("pinEntra").value.trim();
+ if(pinHash(p)===LS.get("pinHash",null)){LS.set("ownerOn",true);renderOwner();$("miPlan").textContent=miPlanInfo();toast("👑 Bienvenido, Héctor")}
+ else{$("pinMsg").innerHTML='<span class="pill r">PIN incorrecto</span>'}}
+function salirOwner(){LS.set("ownerOn",false);renderOwner();$("miPlan").textContent=miPlanInfo();toast("Panel cerrado 🔒")}
+function crearCodigoUI(){const code=generarCodigo($("gPlan").value,$("gDur").value,parseInt($("gUsos").value,10),$("gNota").value.trim());
+ $("codigoNuevo").innerHTML='<div class="finding g">🎁 Tu código:<br><span class="kbd" style="font-size:19px">'+code+'</span><div class="row" style="margin-top:10px"><button class="btn" onclick="copiarTexto(\''+code+'\',\'Código copiado ✅\')">📋 Copiar</button><button class="btn gold" onclick="whatsCodigo(\''+code+'\')">💬 Mandar por WhatsApp</button></div></div>';
+ renderOwnerKeep(code)}
+function renderOwnerKeep(code){const keep=$("codigoNuevo").innerHTML;renderOwner();$("codigoNuevo").innerHTML=keep}
+function whatsCodigo(code){const msg="🎁 Te regalo un pase del Escudo Post-Cuántico HV. Abre la app, toca «🎁 Tengo un código de regalo» y escribe: "+code+" — queda gratis por el tiempo del pase. © 2026 Héctor Valencia";window.open("https://wa.me/?text="+encodeURIComponent(msg),"_blank")}
+function toggleCodigo(idx){const lista=LS.get("codigos",[]);if(lista[idx]){lista[idx].activo=!lista[idx].activo;LS.set("codigos",lista);renderOwner();toast(lista[idx].activo?"Código encendido 🟢":"Código apagado 🔴")}}
+function guardarAjustes(){const a=ajustes();a.precios=a.precios||{};
+ PLANES_BASE.filter(p=>p.id!=="revision").forEach(p=>{const v=parseInt($("precio_"+p.id).value,10);if(!isNaN(v)&&v>=0)a.precios[p.id]=v});
+ a.whats=$("ajWhats").value.trim();a.anuncio=$("ajAnuncio").value.trim();LS.set("ajustes",a);
+ renderAnuncio();renderPlanes();toast("Precios y ajustes guardados ✅")}
+function borrarDatos(){if(confirm("¿Borrar tu escáner, plan, bitácora y pase de este celular? Tu PIN y códigos de dueño se quedan.")){["ultimoEscaneo","planChecks","experimentos","ibmChecks","miPlan","canjeados"].forEach(k=>localStorage.removeItem("escudo_"+k));$("miPlan").textContent=miPlanInfo();toast("Datos borrados 🗑️")}}
+
+/* ---------- Arranque ---------- */
+renderPreguntas();renderAnuncio();$("miPlan").textContent=miPlanInfo();
+(function(){const r=LS.get("ultimoEscaneo",null);if(r){$("bizName").value=r.nombre;$("bizCity").value=r.ciudad}})();
+if("serviceWorker" in navigator&&location.protocol.startsWith("http")){navigator.serviceWorker.register("sw.js").catch(()=>{})}
+</script>
+</body>
+</html>
