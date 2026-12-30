@@ -1,0 +1,57 @@
+name: Publicar Escudo Post-Cuántico HV v1.0
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Preparar sitio y restaurar iconos/APK firmado
+        run: |
+          mkdir -p _site/app
+          for item in index.html hv-intro.js descarga.html manifest.json sw.js icon.svg LICENSE AUTORIA.md README.md kit-lanzamiento.md; do
+            cp -r "$item" _site/
+          done
+          cp app/index.html _site/app/index.html
+          python3 scripts/decode-assets.py _site
+          sha256sum escudo-post-cuantico-hv.apk | tee apk-sha256.txt
+          ls -lh escudo-post-cuantico-hv.apk _site/index.html
+      - name: Activar GitHub Pages
+        uses: actions/configure-pages@v5
+        with:
+          enablement: true
+      - name: Subir sitio
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - name: Desplegar sitio
+        id: deployment
+        uses: actions/deploy-pages@v4
+      - name: Publicar APK Android v1.0
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v1.0
+          name: Escudo Post-Cuántico HV v1.0
+          body: |
+            Descarga para Android del Escudo Post-Cuántico HV v1.0.
+            Escáner post-cuántico para negocios de Tampico, Ciudad Madero y Altamira, con semáforo, demos Shor/Grover, plan de migración ML-KEM/ML-DSA, certificado, códigos de regalo y panel del dueño.
+            © 2026 Héctor Valencia. Gratis en prueba; cobro por confirmar.
+          files: |
+            escudo-post-cuantico-hv.apk
+            apk-sha256.txt
