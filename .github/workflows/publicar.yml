@@ -1,4 +1,4 @@
-name: Publicar Escudo Post-Cuántico HV v1.2
+name: Publicar Escudo Post-Cuántico HV v1.3
 
 on:
   push:
@@ -43,13 +43,13 @@ jobs:
       - name: Desplegar sitio
         id: deployment
         uses: actions/deploy-pages@v4
-      - name: Publicar APK Android v1.2
+      - name: Publicar APK Android v1.3
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: v1.2
-          name: Escudo Post-Cuántico HV v1.2
+          tag_name: v1.3
+          name: Escudo Post-Cuántico HV v1.3
           body: |
-            Descarga para Android del Escudo Post-Cuántico HV v1.2.
+            Descarga para Android del Escudo Post-Cuántico HV v1.3.
             Escáner post-cuántico para negocios de Tampico, Ciudad Madero y Altamira, con semáforo, demos Shor/Grover, plan de migración ML-KEM/ML-DSA, certificado, códigos de regalo y panel del dueño.
             © 2026 Héctor Valencia. Gratis en prueba; cobro por confirmar.
           files: |
