@@ -103,7 +103,7 @@ footer{text-align:center;color:var(--mut);padding:24px 14px 40px;font-size:14px}
 <script src="hv-intro.js" data-auto="on" data-sound="off"></script>
 <header>
   <div class="logo" aria-hidden="true">🛡️</div>
-  <div class="htitle"><b>Escudo Post-Cuántico HV</b><span>Tampico · Madero · Altamira — v1.2</span></div>
+  <div class="htitle"><b>Escudo Post-Cuántico HV</b><span>Tampico · Madero · Altamira — v1.3</span></div>
   <button class="btn" id="btnLang" onclick="toggleLang()" aria-label="English / Español" style="min-height:52px">🌐 EN</button>
   <button class="crown" id="btnCrown" aria-label="Panel del dueño">👑</button>
 </header>
@@ -138,8 +138,9 @@ footer{text-align:center;color:var(--mut);padding:24px 14px 40px;font-size:14px}
   <div class="card evidencia" id="evidenciaInicio">
     <h3 id="evTitle">⚛️ Probado en computadora cuántica real</h3>
     <p><span class="evbig">95%</span> <b>de acierto</b> en la máquina real <b>ibm_kingston</b> de IBM: el algoritmo de Grover encontró la respuesta marcada <b>973 de 1,024 veces</b> el 30 de diciembre de 2026, gastando solo 0.04 de los 10 minutos gratis de la cuenta Open de Héctor Valencia.</p>
+    <p>🎲 Y también <b>azar cuántico verdadero</b>: 8,192 disparos en la misma máquina sacaron los <b>256 números posibles</b>, parejos entre 15 y 48 veces cada uno. Números que nadie puede predecir.</p>
     <button class="btn gold" style="width:100%" onclick="go('ibm')">🧪 Ver la evidencia completa</button>
-    <p class="small">Miniatura educativa de 2 qubits: prueba que el ataque funciona en hardware real, no rompe llaves reales de ningún negocio. © 2026 Héctor Valencia</p>
+    <p class="small">Miniaturas educativas: prueban que la tecnología funciona en hardware real, no rompen llaves reales de ningún negocio. © 2026 Héctor Valencia</p>
   </div>
   <div class="card">
     <h3>📅 El calendario oficial, derecho</h3>
@@ -296,6 +297,30 @@ footer{text-align:center;color:var(--mut);padding:24px 14px 40px;font-size:14px}
     <p>Es una <b>miniatura educativa</b> de 2 qubits. <b>No rompe llaves reales</b> de bancos ni negocios: para eso haría falta una máquina enorme y corregida que todavía no existe. Lo que sí dice es derecho: la tecnología avanza, y por eso conviene migrar a tiempo con el plan de esta app, sin pánico.</p>
     <p class="small">Evidencia del experimento de Héctor Valencia en IBM Quantum (cuenta Open). IBM e ibm_kingston son marcas de IBM; sin afiliación. © 2026 Héctor Valencia</p>
   </div>
+  <div class="card evidencia" id="evidenciaAzar">
+    <h3 id="azarTitle">🎲 Azar cuántico verdadero</h3>
+    <p>El mismo <b>30 de diciembre de 2026</b> corrimos el segundo experimento en hardware real de IBM: <b>8 qubits</b> puestos en superposición (Hadamard) y medidos, <b>8,192 disparos</b>. Cada disparo da un número del 0 al 255 que <b>nadie puede predecir</b>: no lo decide ningún programa, lo decide la física cuántica en el momento de medir.</p>
+    <p><span class="evbig">256/256</span> <b>valores salieron</b> — todos los números posibles, sin que ninguno dominara.</p>
+    <div class="qbars" role="img" aria-label="Distribución del azar cuántico real: conteos entre 15 y 48 por valor, con 32 esperado si fuera perfectamente parejo">
+      <div class="qrow"><span>Mín.</span><div class="qtrack"><div class="qfill" style="width:31%"></div></div><span class="qcount">15 veces</span></div>
+      <div class="qrow"><span>Parejo</span><div class="qtrack"><div class="qfill win" style="width:67%"></div></div><span class="qcount">32 esperado</span></div>
+      <div class="qrow"><span>Máx.</span><div class="qtrack"><div class="qfill" style="width:100%"></div></div><span class="qcount">48 veces</span></div>
+    </div>
+    <p class="small">Si el azar fuera perfectamente parejo, cada número saldría 32 veces (8,192 ÷ 256). Salieron entre 15 y 48: esa variación alrededor de 32 es justo la huella del azar de verdad, sin un valor dominante.</p>
+    <div class="evgrid">
+      <div><b>🖥️ Máquina</b>ibm_kingston · 156 qubits</div>
+      <div><b>📅 Fecha</b>30 de diciembre de 2026, 18:38–18:40</div>
+      <div><b>🧾 Trabajo (job)</b><span class="kbd">dcqq7qgq40ec73ful4bg</span></div>
+      <div><b>🎲 Disparos</b>8,192 · 8 qubits Hadamard + medición</div>
+      <div><b>⏱️ Consumo</b>0.07 de 10 minutos gratis</div>
+      <div><b>👤 Cuenta</b>Open Plan de Héctor Valencia</div>
+    </div>
+    <h3>✅ Qué sí prueba</h3>
+    <p>Que ya podemos generar <b>números imposibles de predecir</b> en hardware cuántico real. Ese azar verdadero sirve como <b>semilla para los códigos de regalo</b> y para cualquier llave que necesite nacer impredecible: si nadie puede adivinar el número, nadie puede adivinar el código.</p>
+    <h3>🚫 Qué NO prueba</h3>
+    <p>El azar solo <b>no garantiza seguridad</b>: es <b>una pieza</b> del escudo, no todo el escudo. Siguen haciendo falta llaves post-cuánticas (ML-KEM/ML-DSA), contraseñas largas únicas, 2FA y respaldos. Y ojo derecho: los códigos de esta app hoy se generan en tu celular; esta evidencia muestra la fuente de azar real que respalda el método.</p>
+    <p class="small">Evidencia del experimento de Héctor Valencia en IBM Quantum (cuenta Open). IBM e ibm_kingston son marcas de IBM; sin afiliación. © 2026 Héctor Valencia</p>
+  </div>
   <div class="card">
     <h3>⏱️ Minutos gratis de IBM</h3>
     <p>El <b>Open Plan</b> de IBM Quantum da hasta <b>10 minutos de procesador cuántico real cada 28 días</b> (tiempo de máquina, no de fila). Alcanza de sobra para circuitos de juguete como Grover de 2–3 qubits: cada experimento gasta segundos.</p>
@@ -360,7 +385,7 @@ print(sim.run(qc, shots=1024).result().get_counts())
 </section>
 </main>
 <footer>
-  🛡️ Escudo Post-Cuántico HV v1.2 · Hecho en Tampico, Tamaulipas<br>
+  🛡️ Escudo Post-Cuántico HV v1.3 · Hecho en Tampico, Tamaulipas<br>
   <b>© 2026 Héctor Valencia</b> · Diseño y código originales · Fuentes técnicas con crédito<br>
   Revisión educativa: no sustituye una auditoría de seguridad profesional.
 </footer>
@@ -2866,12 +2891,12 @@ function descargarCert(){
 
 /* ---------- IBM ---------- */
 function renderIBM(){
- const steps=["1. Primero practica aquí: demos Shor/Grover y el código Qiskit en simulador local.","2. ✅ Cuenta Open de Héctor Valencia ya activa (10 min gratis/28 días, sin tarjeta).","3. El token se guarda solo en la caja segura, nunca por chat ni en esta app.","4. ✅ Primer experimento real hecho: Grover en ibm_kingston, 95.02% en |11⟩ (ver evidencia arriba).","5. Se comparan simulador vs. hardware real: el ruido también enseña."];
+ const steps=["1. Primero practica aquí: demos Shor/Grover y el código Qiskit en simulador local.","2. ✅ Cuenta Open de Héctor Valencia ya activa (10 min gratis/28 días, sin tarjeta).","3. El token se guarda solo en la caja segura, nunca por chat ni en esta app.","4. ✅ Primer experimento real hecho: Grover en ibm_kingston, 95.02% en |11⟩ (ver evidencia arriba).","5. ✅ Segundo experimento real hecho: azar verdadero 8 qubits, 256/256 valores parejos (ver evidencia arriba).","6. Se comparan simulador vs. hardware real: el ruido también enseña."];
  const c=LS.get("ibmChecks",{});
  $("ibmSteps").innerHTML=steps.map((s,i)=>'<label class="check"><input type="checkbox" '+(c[i]?"checked":"")+' onchange="toggleIBM('+i+',this.checked)"><span>'+s+"</span></label>").join("");
  const exps=LS.get("experimentos",[]);
- const precargado={nota:"⚛️ REAL · Grover 2 qubits en ibm_kingston (156q): 973/1024 en |11⟩ = 95.02% · job dcqnhoe0csbc73fij2f0 · consumo 0.04/10 min · cuenta Open de Héctor Valencia",fecha:"2026-12-30T15:35:00"};
- const todos=exps.some(e=>String(e.nota).includes("dcqnhoe0csbc73fij2f0"))?exps:exps.concat([precargado]);
+ const precargados=[{nota:"⚛️ REAL · Grover 2 qubits en ibm_kingston (156q): 973/1024 en |11⟩ = 95.02% · job dcqnhoe0csbc73fij2f0 · consumo 0.04/10 min · cuenta Open de Héctor Valencia",fecha:"2026-12-30T15:35:00"},{nota:"🎲 REAL · Azar verdadero 8 qubits en ibm_kingston: 8192 disparos, 256/256 valores, conteos 15–48 (esperado 32), distribución pareja · job dcqq7qgq40ec73ful4bg · consumo 0.07/10 min · cuenta Open de Héctor Valencia",fecha:"2026-12-30T18:40:00"}];
+ const todos=exps.concat(precargados.filter(pr=>!exps.some(e=>String(e.nota).includes(pr.nota.match(/job (\S+)/)[1]))));
  $("expList").innerHTML=todos.slice().sort((a,b)=>new Date(b.fecha)-new Date(a.fecha)).map(e=>'<div class="finding g"><span class="small">'+new Date(e.fecha).toLocaleString("es-MX")+"</span><br>"+esc(e.nota)+"</div>").join("");
 }
 function toggleIBM(i,v){const c=LS.get("ibmChecks",{});c[i]=v;LS.set("ibmChecks",c)}
@@ -3058,7 +3083,8 @@ const I18N={
  "#heroSub":{es:"Revisión seria y de confianza para negocios del Golfo: contraseñas, llaves y sistemas que una computadora cuántica grande podría romper mañana — y el plan claro para cambiarlos a tiempo.",en:"A serious, trusted review for Gulf businesses: passwords, keys and systems a large quantum computer could break tomorrow — and a clear plan to replace them in time."},
  "#heroBtn1":{es:"🔍 Revisión GRATIS de mi negocio",en:"🔍 FREE review of my business"},
  "#heroBtn2":{es:"⚛️ Ver cómo ataca Shor y Grover (miniatura)",en:"⚛️ See how Shor and Grover attack (miniature)"},
- "#evTitle":{es:"⚛️ Probado en computadora cuántica real",en:"⚛️ Tested on a real quantum computer"}
+ "#evTitle":{es:"⚛️ Probado en computadora cuántica real",en:"⚛️ Tested on a real quantum computer"},
+ "#azarTitle":{es:"🎲 Azar cuántico verdadero",en:"🎲 True quantum randomness"}
 };
 const NAV_I18N={inicio:{es:"🏠 Inicio",en:"🏠 Home"},escaner:{es:"🔍 Escáner gratis",en:"🔍 Free scanner"},demo:{es:"⚛️ Demo cuántica",en:"⚛️ Quantum demo"},plan:{es:"🗺️ Plan de migración",en:"🗺️ Migration plan"},cert:{es:"🏅 Certificado",en:"🏅 Certificate"},planes:{es:"💳 Planes",en:"💳 Plans"},ibm:{es:"🧪 IBM Quantum",en:"🧪 IBM Quantum"},ayuda:{es:"❓ Ayuda",en:"❓ Help"}};
 const H2_I18N={"sec-escaner":{es:"🔍 Escáner post-cuántico",en:"🔍 Post-quantum scanner"},"sec-demo":{es:"⚛️ Demo cuántica en miniatura",en:"⚛️ Quantum demo in miniature"},"sec-plan":{es:"🗺️ Plan de migración post-cuántica",en:"🗺️ Post-quantum migration plan"},"sec-cert":{es:"🏅 Certificado del negocio",en:"🏅 Business certificate"},"sec-planes":{es:"💳 Planes y precios",en:"💳 Plans and prices"},"sec-ibm":{es:"🧪 Laboratorio IBM Quantum",en:"🧪 IBM Quantum Lab"},"sec-ayuda":{es:"❓ Ayuda y fuentes",en:"❓ Help and sources"}};
