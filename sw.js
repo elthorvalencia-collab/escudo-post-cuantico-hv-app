@@ -1,5 +1,5 @@
-/* Escudo Post-Cuántico HV v1.1 — © 2026 Héctor Valencia */
-const CACHE="escudo-hv-v2";
+/* Escudo Post-Cuántico HV v1.2 — © 2026 Héctor Valencia */
+const CACHE="escudo-hv-v3";
 const ASSETS=["./","index.html","hv-intro.js","icon.svg","manifest.json"];
 self.addEventListener("install",e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS)).then(()=>self.skipWaiting()))});
 self.addEventListener("activate",e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});

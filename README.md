@@ -1,4 +1,4 @@
-# Escudo Post-Cuántico HV v1.1 🛡️⚛️
+# Escudo Post-Cuántico HV v1.2 🛡️⚛️
 
 **© 2026 Héctor Valencia** · Hecho en Tampico, Tamaulipas.
 
@@ -12,13 +12,16 @@ pagada con precios justos editables solo por el dueño.
 - Intro oficial Héctor Valencia v22.4, panel 👑 con PIN y pase libre.
 - Códigos de regalo para la familia (plan/duración/usos, lista y apagar).
 - Planes gratis en prueba; cobro por confirmar.
-- Laboratorio IBM Quantum: simulador local primero; Open Plan gratis
-  (10 min/28 días) cuando Héctor cree su cuenta; token nunca por chat.
+- Laboratorio IBM Quantum: cuenta Open de Héctor Valencia activa
+  (10 min gratis/28 días, sin tarjeta); token nunca por chat.
+- ⚛️ Evidencia real v1.2: Grover 2 qubits en ibm_kingston el 2026-12-30,
+  973/1024 en |11⟩ (95.02%), job dcqnhoe0csbc73fij2f0, consumo 0.04/10 min.
+  Miniatura educativa: no rompe llaves reales.
 - Todo se calcula en el celular; no se guardan contraseñas ni se manda nada
   a servidores. Nunca promete romper llaves reales.
 
-## Enlaces v1.1
+## Enlaces v1.2
 - App: https://elthorvalencia-collab.github.io/escudo-post-cuantico-hv-app/
 - Descarga: https://elthorvalencia-collab.github.io/escudo-post-cuantico-hv-app/descarga.html
 - iPhone: https://elthorvalencia-collab.github.io/escudo-post-cuantico-hv-app/app/
-- APK Android v1.1: https://github.com/elthorvalencia-collab/escudo-post-cuantico-hv-app/releases/download/v1.1/escudo-post-cuantico-hv.apk
+- APK Android v1.2: https://github.com/elthorvalencia-collab/escudo-post-cuantico-hv-app/releases/download/v1.2/escudo-post-cuantico-hv.apk
